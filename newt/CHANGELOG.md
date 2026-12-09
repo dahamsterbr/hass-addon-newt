@@ -5,6 +5,11 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [1.22.1 - 2026-12-09]
+- Newt version bumped to 1.20.1
+- Add support for env vars in all blueprints including annotations
+- Add support for restricting k8s namespace with KUBERNETES_NAMESPACE and --kubernetes-namespace
+
 ## [1.20.1 - 2026-11-22]
 - Newt version bumped to 1.20.1
 - Add --local-endpoints to list IPs for local connections to try
