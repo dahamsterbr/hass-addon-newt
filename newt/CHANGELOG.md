@@ -5,6 +5,12 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+
+## [1.22.2 - 2026-12-18]
+- Fix keep a K8S service's first target name when it adds a target
+- Add blueprints allow naming K8S Service targets
+- Add blueprints let K8S services add index-free targets to a shared resource
+
 ## [1.22.1 - 2026-12-09]
 - Newt version bumped to 1.20.1
 - Add support for env vars in all blueprints including annotations
